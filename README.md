@@ -12,7 +12,7 @@
 
 
 ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ
-ㅤㅤㅤㅤㅤㅤ[![Colormytree](https://github.com/Molohyi4ik/Molohyi4ik/blob/39e6d23e92152eb164dc634743ac034f498c7dfe/dean-winchester-christmas.gif)](https://colormytree.me/2026/01M8VTBKCTYQF8P8ABWB142QAQ)ㅤㅤ
+ㅤㅤㅤㅤㅤㅤ[<img src="https://raw.githubusercontent.com/Molohyi4ik/Molohyi4ik/39e6d23e92152eb164dc634743ac034f498c7dfe/dean-winchester-christmas.gif" width="300" height="300">](https://colormytree.me/2026/01M8VTBKCTYQF8P8ABWB142QAQ)ㅤㅤ
 
 ㅤㅤㅤㅤ
 ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ***TYPOLOGY***
