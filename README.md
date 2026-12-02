@@ -6,9 +6,10 @@
 
 ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ <img src="https://github.com/Molohyi4ik/Molohyi4ik/blob/7e957c7405f62d6993695c656b86c15ca247faf4/%D0%B3%D0%B8%D1%84%D0%BA%D0%B8/dean-and-sam.gif" width="500" height="150"/>
 
-ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤCOLOR MY 🌲 -> https://colormytree.me/2026/01M8VTBKCTYQF8P8ABWB142QAQ
+ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤCOLOR MY 🌲 -> https://colormytree.me/2026/01M8VTBKCTYQF8P8ABWB142QAQㅤㅤㅤ
+
 ㅤㅤㅤㅤ
-ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ***TYPOLOGY***
+ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ***TYPOLOGY***
 
 ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ	(╯°□°）╯︵ ┻━┻ *4w3 sx478; ELVF; enfp iee; choleric; sluai* 
 
