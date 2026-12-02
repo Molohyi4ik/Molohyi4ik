@@ -6,7 +6,7 @@
 
 ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ <img src="https://github.com/Molohyi4ik/Molohyi4ik/blob/7e957c7405f62d6993695c656b86c15ca247faf4/%D0%B3%D0%B8%D1%84%D0%BA%D0%B8/dean-and-sam.gif" width="500" height="150"/>
 
-ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ***Click on the gif under for color my tree link 🌲***ㅤㅤㅤ
+ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ***Click on the gif under for color my tree link 🌲***ㅤㅤㅤ
 
 ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ↓ ↓ ↓ 
 
