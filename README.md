@@ -7,7 +7,7 @@
 ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ <img src="https://github.com/Molohyi4ik/Molohyi4ik/blob/7e957c7405f62d6993695c656b86c15ca247faf4/%D0%B3%D0%B8%D1%84%D0%BA%D0%B8/dean-and-sam.gif" width="500" height="150"/>
 ㅤㅤ
 
-ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ***Click on the gif under for color my tree link 🎄***ㅤㅤㅤ
+ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ***Click on the gif under for COLOR my tree link 🎄***ㅤㅤㅤ
 
 ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ↓ ↓ ↓ 
 
@@ -15,6 +15,13 @@
 ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ
 ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ[<img src="https://raw.githubusercontent.com/Molohyi4ik/Molohyi4ik/39e6d23e92152eb164dc634743ac034f498c7dfe/dean-winchester-christmas.gif" width="200" height="150">](https://colormytree.me/2026/01M8VTBKCTYQF8P8ABWB142QAQ)ㅤㅤ
 
+
+ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ***Click on the gif under for DECO my tree link 🎄***ㅤㅤㅤ
+
+ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ↓ ↓ ↓ 
+
+
+ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ[<img src="https://raw.githubusercontent.com/Molohyi4ik/Molohyi4ik/39e6d23e92152eb164dc634743ac034f498c7dfe/dean-winchester-christmas.gif" width="200" height="150">](https://decomytree.net/ru/t/qhcfsxgw)ㅤㅤ
 ㅤㅤㅤㅤ
 ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ***TYPOLOGY***
 
