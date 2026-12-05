@@ -21,11 +21,14 @@
 ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ↓ ↓ ↓ 
 
 
-ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ[<img src="https://raw.githubusercontent.com/Molohyi4ik/Molohyi4ik/39e6d23e92152eb164dc634743ac034f498c7dfe/dean-winchester-christmas.gif" width="200" height="150">](https://decomytree.net/ru/t/qhcfsxgw)ㅤㅤ
-ㅤㅤㅤㅤ
-ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ***TYPOLOGY***
+ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ
+ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ[<img src="https://github.com/Molohyi4ik/Molohyi4ik/blob/980ed513e9ff881c1d70b4b8827fd396109fd23b/dean-winchester%20(1).gif" width="200" height="150">](https://decomytree.net/ru/t/qhcfsxgw)ㅤㅤㅤㅤ
+ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ
+ㅤㅤㅤ
 
-ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ	(╯°□°）╯︵ ┻━┻ *4w3 sx478; ELVF; enfp iee; choleric; sluai* 
+ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ***TYPOLOGY***
+
+ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ	(╯°□°）╯︵ ┻━┻ *4w3 sx478; ELVF; enfp iee; choleric; sluai* 
 
 
 ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ-ˋˏ ༻❁༺ ˎˊ-
