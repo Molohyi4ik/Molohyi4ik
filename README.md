@@ -30,6 +30,10 @@
 
 ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ*ੈ✩‧₊˚꒰ㅤ [***ART TGC***](https://t.me/mlh4k)ㅤ ꒱⋆·˚ ༘ *
 
+ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ𖤐 ‿̩͙⊱༒︎༻ [***Molo's SPN channel***](https://t.me/moloSPN) ༺༒︎⊰‿̩͙ 𖤐
+
+ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ***IN RUS***
+
 
 ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ<img src="https://github.com/Molohyi4ik/Molohyi4ik/blob/b2e70559ddceb11bfb7a8f158f56566900a1bd85/940d82291866c35ea449fc258aea45ff.gif" width="260" height="70"/>
 
