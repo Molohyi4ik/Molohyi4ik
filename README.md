@@ -21,6 +21,9 @@
 ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ	(╯°□°）╯︵ ┻━┻ *4w3 sx478; ELVF; enfp iee; choleric; sluai* 
 
 
+
+ㅤㅤㅤㅤ<img src="https://github.com/Molohyi4ik/Molohyi4ik/blob/7e957c7405f62d6993695c656b86c15ca247faf4/%D0%B3%D0%B8%D1%84%D0%BA%D0%B8/mybestieandme.gif" width="750" height="310"/>
+
 ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ-ˋˏ ༻❁༺ ˎˊ-
 
 ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ✧ ೃ*✩➮.; °❀‿‿‿‿(ㅤ [***INFO***](https://t.me/mlh4kinfo)ㅤ )‿‿‿‿❀°₊˚.༄ ೃ -
