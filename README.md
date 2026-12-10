@@ -5,7 +5,20 @@
 <img src="./гифки/боб.gif" />
 <img src="https://komarev.com/ghpvc/?username=molohyi4ik&label=зырики&color=6aa230&style=for-the-badge" alt="зырики" />
 
-<br><br>
+<br>
+
+</div>
+<div align="center"><br>
+
+<img src="./гифки/cat-cats.gif" width="90" alt="gif" /><br>
+<a href="https://molo.atabook.org/">atabook</a><br>
+<a href="https://t.me/mlh4kinfo">INFO</a><br>
+<a href="https://t.me/mlh4k">ART TGC</a><br>
+<a href="https://t.me/moloSPN">Molo's SPN channel</a><br>
+
+</div>
+
+<br>
 
 <img src="./гифки/transgender-trans.gif" width="50" height="30" />
 <img src="./гифки/human-pride.gif" width="90" height="50" />
@@ -36,26 +49,6 @@
 <img src="./гифки/mybestieandme.gif" width="750" height="310" />
 
 <br><br>
-
--ˋˏ ༻❁༺ ˎˊ-
-
-✧ ೃ*✩➮.; °❀‿‿‿‿( [***INFO***](https://t.me/mlh4kinfo) )‿‿‿‿❀°₊˚.༄ ೃ -
-
-*ੈ✩‧₊˚꒰ [***ART TGC***](https://t.me/mlh4k) ꒱⋆·˚ ༘ *
-
-𖤐 ‿̩͙⊱༒︎༻ [***Molo's SPN channel***](https://t.me/moloSPN) ༺༒︎⊰‿̩͙ 𖤐
-
-<br>
-
-***IN RUS***
-
-✧.* **[IT'S ME !!]** ·˚ *
-
-*ੈ✩‧₊˚ˏˋ°•*⁀➷ ( •̀ ω •́ )
-
-<img src="./гифки/кот.gif" width="210" height="110" />
-
-<br><br>
 <img src="./гифки/supernatural-dean-winchester.gif" width="120" />
 <img src="./гифки/mugshot-dean-winchester.gif" width="120" />
 <img src="./гифки/mugshot-sam-winchester.gif" width="120" />
@@ -64,14 +57,3 @@
 <img src="./гифки/dean-winchester-wink.gif" width="120" />
 <img src="./гифки/j2-jared-padalecki.gif" width="120" />
 <img src="./гифки/look-over-john.gif" width="120" />
-
-</div>
-<div align="center"><br>
-
-<img src="./гифки/cat-cats.gif" width="90" alt="gif" /><br>
-<a href="https://molo.atabook.org/">atabook</a><br>
-<a href="https://t.me/mlh4kinfo">INFO</a><br>
-<a href="https://t.me/mlh4k">ART TGC</a><br>
-<a href="https://t.me/moloSPN">Molo's SPN channel</a><br>
-
-</div>
