@@ -1,6 +1,7 @@
 <div align="center">
 
 <h1><b><i>Пррр я Мóло (o゜▽゜)o☆ 
+<br><br>
 Mólo</i></b></h1>
 
 <img src="./гифки/боб.gif" />
@@ -11,23 +12,17 @@ Mólo</i></b></h1>
 </div>
 <div align="center"><br>
 
-
-<img src="./гифки/mybestieandme.gif" width="550" height="310" />
+<img src="./гифки/mybestieandme.gif" width="550" height="310" /><br>
 <a href="https://molo.atabook.org/">atabook</a><br>
 <a href="https://t.me/mlh4kinfo">INFO</a><br>
 <a href="https://t.me/mlh4k">ART TGC</a><br>
 <a href="https://t.me/moloSPN">Molo's SPN channel</a><br>
 <a href="https://colormytree.me/2026/01M8VTBKCTYQF8P8ABWB142QAQ">COLOR MY TREE 🎄</a><br>
-
+TYPOLOGY
+(╯°□°）╯︵ ┻━┻ *4w3 sx478; ELVF; enfp iee; choleric; sluai*
 </div>
 
-<br><br>
-
-***TYPOLOGY***
-
-(╯°□°）╯︵ ┻━┻ *4w3 sx478; ELVF; enfp iee; choleric; sluai*
-
-<br><br>
+<br>
 <img src="./гифки/supernatural-dean-winchester.gif" width="120" />
 <img src="./гифки/mugshot-dean-winchester.gif" width="120" />
 <img src="./гифки/mugshot-sam-winchester.gif" width="120" />
