@@ -2,7 +2,7 @@
 
 <h1><b><i>Пррр я Мóло (o゜▽゜)o☆ — Mólo</i></b></h1>
 
-<img src="./боб.gif" />
+<img src="./гифкибоб.gif" />
 <img src="https://komarev.com/ghpvc/?username=molohyi4ik&label=зырики&color=6aa230&style=for-the-badge" alt="зырики" />
 
 <br><br>
@@ -53,7 +53,7 @@
 
 *ੈ✩‧₊˚ˏˋ°•*⁀➷ ( •̀ ω •́ )
 
-<img src="./кот.gif" width="210" height="110" />
+<img src="./гифки/кот.gif" width="210" height="110" />
 
 <br><br>
 <img src="./гифки/supernatural-dean-winchester.gif" width="120" />
