@@ -12,7 +12,7 @@ Mólo</i></b></h1>
 <div align="center"><br>
 
 
-<img src="./гифки/dean-and-sam.gif" width="300" height="150" />
+<img src="./гифки/mybestieandme.gif" width="550" height="310" />
 <a href="https://molo.atabook.org/">atabook</a><br>
 <a href="https://t.me/mlh4kinfo">INFO</a><br>
 <a href="https://t.me/mlh4k">ART TGC</a><br>
@@ -22,24 +22,10 @@ Mólo</i></b></h1>
 </div>
 
 <br><br>
-<img src="./гифки/transgender-trans.gif" width="50" height="30" />
-<img src="./гифки/human-pride.gif" width="90" height="50" />
-<img src="./гифки/gay-gay-pride.gif" width="50" height="30" />
-
-<br><br>
-
-<img src="./гифки/dean-and-sam.gif" width="500" height="150" />
-
-<br><br>
-
 
 ***TYPOLOGY***
 
 (╯°□°）╯︵ ┻━┻ *4w3 sx478; ELVF; enfp iee; choleric; sluai*
-
-<br><br>
-
-<img src="./гифки/mybestieandme.gif" width="750" height="310" />
 
 <br><br>
 <img src="./гифки/supernatural-dean-winchester.gif" width="120" />
