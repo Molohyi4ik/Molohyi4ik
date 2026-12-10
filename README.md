@@ -66,14 +66,13 @@
 <img src="./гифки/look-over-john.gif" width="120" />
 
 </div>
-<br>
+<div align="center">
 
-<img src="./гифки/cat-cats.gif" width="90" align="right" alt="gif" />
+<img src="./гифки/cat-cats.gif" width="90" alt="gif" /><br>
+atabook<br>
+ввввв<br>
+вввв<br>
+(wip)<br>
+<a href="https://molo.atabook.org/">atabook</a>
 
-atabook  
-ввввв  
-вввв  
-(wip)  
-[atabook](https://molo.atabook.org/)
-
-<br clear="all" />
+</div>
