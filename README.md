@@ -69,10 +69,12 @@
 <div align="center">
 
 <img src="./гифки/cat-cats.gif" width="90" alt="gif" /><br>
-atabook<br>
 ввввв<br>
 вввв<br>
 (wip)<br>
 <a href="https://molo.atabook.org/">atabook</a>
+<a href="https://t.me/mlh4kinfo">INFO</a>
+<a href="https://t.me/mlh4k">ART TGC</a>
+<a href="https://t.me/moloSPN">Molo's SPN channel</a>
 
 </div>
