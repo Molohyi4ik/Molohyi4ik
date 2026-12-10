@@ -66,15 +66,12 @@
 <img src="./гифки/look-over-john.gif" width="120" />
 
 </div>
-<div align="center">
+<div align="center"><br>
 
 <img src="./гифки/cat-cats.gif" width="90" alt="gif" /><br>
-ввввв<br>
-вввв<br>
-(wip)<br>
-<a href="https://molo.atabook.org/">atabook</a>
-<a href="https://t.me/mlh4kinfo">INFO</a>
-<a href="https://t.me/mlh4k">ART TGC</a>
-<a href="https://t.me/moloSPN">Molo's SPN channel</a>
+<a href="https://molo.atabook.org/">atabook</a><br>
+<a href="https://t.me/mlh4kinfo">INFO</a><br>
+<a href="https://t.me/mlh4k">ART TGC</a><br>
+<a href="https://t.me/moloSPN">Molo's SPN channel</a><br>
 
 </div>
