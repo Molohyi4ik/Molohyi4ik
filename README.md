@@ -52,3 +52,27 @@
 <img src="https://github.com/Molohyi4ik/Molohyi4ik/blob/9d29877facc295134fd6d9d4a8af742abb0b8d4b/%D0%B3%D0%B8%D1%84%D0%BA%D0%B8/bayarunas-kazmin.gif" width="120" height="110"/>ㅤ<img src="https://github.com/Molohyi4ik/Molohyi4ik/blob/1eb49b94d05dce9ae6ade397474fcbc5965cb734/%D0%B3%D0%B8%D1%84%D0%BA%D0%B8/leon-leon-kennedy.gif" width="120" height="110"/>ㅤ<img src="https://github.com/Molohyi4ik/Molohyi4ik/blob/1eb49b94d05dce9ae6ade397474fcbc5965cb734/%D0%B3%D0%B8%D1%84%D0%BA%D0%B8/leon-kennedy-leon-s-kennedy.gif" width="120" height="110"/>ㅤ<img src="https://github.com/Molohyi4ik/Molohyi4ik/blob/1eb49b94d05dce9ae6ade397474fcbc5965cb734/%D0%B3%D0%B8%D1%84%D0%BA%D0%B8/leon-kennedy-eyeballs.gif" width="120" height="110"/>ㅤ<img src="https://github.com/Molohyi4ik/Molohyi4ik/blob/1eb49b94d05dce9ae6ade397474fcbc5965cb734/%D0%B3%D0%B8%D1%84%D0%BA%D0%B8/leon-kennedy-ashley-graham.gif" width="120" height="110"/>ㅤ<img src="https://github.com/Molohyi4ik/Molohyi4ik/blob/9d29877facc295134fd6d9d4a8af742abb0b8d4b/%D0%B3%D0%B8%D1%84%D0%BA%D0%B8/resident-evil4-resident-evil.gif" width="120" height="110"/> <img src="https://github.com/Molohyi4ik/Molohyi4ik/blob/3a66205b4d63152cecb58527e27a9f0dc22ff940/%D0%B3%D0%B8%D1%84%D0%BA%D0%B8/supernatural-dean-winchester.gif" width="120" height="110"/> <img src="https://github.com/Molohyi4ik/Molohyi4ik/blob/7e957c7405f62d6993695c656b86c15ca247faf4/%D0%B3%D0%B8%D1%84%D0%BA%D0%B8/mybestieandme.gif" width="120" height="110"/> <img src="https://github.com/Molohyi4ik/Molohyi4ik/blob/7e957c7405f62d6993695c656b86c15ca247faf4/%D0%B3%D0%B8%D1%84%D0%BA%D0%B8/dean-and-sam.gif" width="120" height="110"/> <img src="https://github.com/Molohyi4ik/Molohyi4ik/blob/7e957c7405f62d6993695c656b86c15ca247faf4/%D0%B3%D0%B8%D1%84%D0%BA%D0%B8/mugshot-dean-winchester.gif" width="120" height="110"/> <img src="https://github.com/Molohyi4ik/Molohyi4ik/blob/7e957c7405f62d6993695c656b86c15ca247faf4/%D0%B3%D0%B8%D1%84%D0%BA%D0%B8/mugshot-sam-winchester.gif" width="120" height="110"/> <img src="https://github.com/Molohyi4ik/Molohyi4ik/blob/7e957c7405f62d6993695c656b86c15ca247faf4/%D0%B3%D0%B8%D1%84%D0%BA%D0%B8/hands-up-jensen-ackles.gif" width="120" height="110"/> <img src="https://github.com/Molohyi4ik/Molohyi4ik/blob/7e957c7405f62d6993695c656b86c15ca247faf4/%D0%B3%D0%B8%D1%84%D0%BA%D0%B8/aim-dean-winchester.gif" width="120" height="110"/> <img src="https://github.com/Molohyi4ik/Molohyi4ik/blob/7e957c7405f62d6993695c656b86c15ca247faf4/%D0%B3%D0%B8%D1%84%D0%BA%D0%B8/dean-winchester-wink.gif" width="120" height="110"/> <img src="https://github.com/Molohyi4ik/Molohyi4ik/blob/7e957c7405f62d6993695c656b86c15ca247faf4/%D0%B3%D0%B8%D1%84%D0%BA%D0%B8/j2-jared-padalecki.gif" width="120" height="110"/> <img src="https://github.com/Molohyi4ik/Molohyi4ik/blob/7e957c7405f62d6993695c656b86c15ca247faf4/%D0%B3%D0%B8%D1%84%D0%BA%D0%B8/look-over-john.gif" width="120" height="110"/>
 
 
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+
+  <div class="box">
+    <div class="left">
+      <div>ata..</div>
+      <div>rentry</div>
+      <div>shiny button (wip)</div>
+      <a href="https://prn.cc">prn.cc</a>
+      <div>lovemail(wip)</div>
+    </div>
+
+    <div class="right">
+  <img src="./cat-cats.gif" alt="gif" />
+    </div>
+  </div>
+
+</body>
+</html>

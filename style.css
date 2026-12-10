@@ -1,0 +1,30 @@
+
+    .box {
+      max-width: 390px;
+      margin: 40px auto;
+      border: 1px solid #cfd6dd;
+      display: grid;
+      grid-template-columns: 1.5fr 0.85fr;
+      font-family: Verdana, sans-serif;
+      font-size: 13px;
+    }
+
+    .left {
+      padding: 14px 16px;
+      border-right: 1px solid #cfd6dd;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .right {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 12px;
+    }
+
+    .right img {
+      max-width: 90px;
+      image-rendering: pixelated;
+    }
