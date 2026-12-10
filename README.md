@@ -35,3 +35,4 @@ TYPOLOGY (╯°□°）╯︵ ┻━┻<br>
 <img src="./гифки/dean-winchester-wink.gif" width="120" />
 <img src="./гифки/j2-jared-padalecki.gif" width="120" />
 <img src="./гифки/look-over-john.gif" width="120" />
+</br>
