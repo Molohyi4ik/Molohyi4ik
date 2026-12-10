@@ -49,8 +49,6 @@
 
 ***IN RUS***
 
-<img src="./940d82291866c35ea449fc258aea45ff.gif" width="260" height="70" />
-
 ✧.* **[IT'S ME !!]** ·˚ *
 
 *ੈ✩‧₊˚ˏˋ°•*⁀➷ ( •̀ ω •́ )
@@ -58,40 +56,6 @@
 <img src="./кот.gif" width="210" height="110" />
 
 <br><br>
-
-<img src="./гифки/lyney-lyney-bow.gif" width="142" height="110" />
-<img src="./гифки/lyney-lynette.gif" width="180" height="110" />
-<img src="./гифки/lyney-genshin.gif" width="120" height="110" />
-<img src="./гифки/lyney-genshin-lyney.gif" width="120" height="110" />
-<img src="./гифки/fatui-fatuus.gif" width="120" height="110" />
-<img src="./гифки/genshin-impact-lyney.gif" width="110" height="110" />
-<img src="./гифки/genshin-lyney-lyney.gif" width="80" height="110" />
-<img src="./гифки/genshin-lyney.gif" width="162" height="110" />
-<img src="./гифки/kieru-genshin.gif" width="162" height="110" />
-<img src="./гифки/lynette-freminet.gif" width="130" height="110" />
-<img src="./гифки/lyney-genshin%20(1).gif" width="120" height="110" />
-<img src="./гифки/lyney-genshin-impact.gif" width="162" height="110" />
-<img src="./гифки/lyney-lyney-skin.gif" width="162" height="110" />
-<img src="./гифки/lyney-speechbubble.gif" width="120" height="110" />
-<img src="./гифки/lyney-tada.gif" width="120" height="110" />
-<img src="./гифки/wriothersley-lyney.gif" width="120" height="110" />
-<img src="./гифки/magicpixel-lyney.gif" width="120" height="110" />
-<img src="./гифки/genshin-genshin-impact.gif" width="120" height="110" />
-<img src="./гифки/lyney-kinich.gif" width="120" height="110" />
-<img src="./гифки/lyney-genshin-impact%20(1).gif" width="120" height="110" />
-<img src="./гифки/lyney-snap.gif" width="120" height="110" />
-<img src="./гифки/lyney-oops.gif" width="120" height="110" />
-<img src="./гифки/lyney-lynette%20(1).gif" width="120" height="110" />
-<img src="./гифки/lyney-genshin-impact%20(4).gif" width="120" height="110" />
-<img src="./гифки/lyney-genshin-impact%20(2).gif" width="120" height="110" />
-<img src="./гифки/lynette-genshin-impact.gif" width="120" height="110" />
-<img src="./гифки/hoyofair-genshin-impact.gif" width="120" height="110" />
-<img src="./гифки/bayarunas-kazmin.gif" width="120" height="110" />
-<img src="./гифки/leon-leon-kennedy.gif" width="120" height="110" />
-<img src="./гифки/leon-kennedy-leon-s-kennedy.gif" width="120" height="110" />
-<img src="./гифки/leon-kennedy-eyeballs.gif" width="120" height="110" />
-<img src="./гифки/leon-kennedy-ashley-graham.gif" width="120" height="110" />
-<img src="./гифки/resident-evil4-resident-evil.gif" width="120" height="110" />
 <img src="./гифки/supernatural-dean-winchester.gif" width="120" height="110" />
 <img src="./гифки/mugshot-dean-winchester.gif" width="120" height="110" />
 <img src="./гифки/mugshot-sam-winchester.gif" width="120" height="110" />
