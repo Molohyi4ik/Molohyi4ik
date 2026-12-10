@@ -56,17 +56,16 @@
 <img src="./кот.gif" width="210" height="110" />
 
 <br><br>
-<img src="./гифки/supernatural-dean-winchester.gif" width="120" height="110" />
-<img src="./гифки/mugshot-dean-winchester.gif" width="120" height="110" />
-<img src="./гифки/mugshot-sam-winchester.gif" width="120" height="110" />
-<img src="./гифки/hands-up-jensen-ackles.gif" width="120" height="110" />
-<img src="./гифки/aim-dean-winchester.gif" width="120" height="110" />
-<img src="./гифки/dean-winchester-wink.gif" width="120" height="110" />
-<img src="./гифки/j2-jared-padalecki.gif" width="120" height="110" />
-<img src="./гифки/look-over-john.gif" width="120" height="110" />
+<img src="./гифки/supernatural-dean-winchester.gif" width="120" />
+<img src="./гифки/mugshot-dean-winchester.gif" width="120" />
+<img src="./гифки/mugshot-sam-winchester.gif" width="120" />
+<img src="./гифки/hands-up-jensen-ackles.gif" width="120" />
+<img src="./гифки/aim-dean-winchester.gif" width="120" />
+<img src="./гифки/dean-winchester-wink.gif" width="120" />
+<img src="./гифки/j2-jared-padalecki.gif" width="120" />
+<img src="./гифки/look-over-john.gif" width="120" />
 
 </div>
-
 <br>
 
 <img src="./гифки/cat-cats.gif" width="90" align="right" alt="gif" />
