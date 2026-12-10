@@ -17,9 +17,13 @@ Mólo</i></b></h1>
 <a href="https://t.me/mlh4kinfo">INFO</a><br>
 <a href="https://t.me/mlh4k">ART TGC</a><br>
 <a href="https://t.me/moloSPN">Molo's SPN channel</a><br>
-<a href="https://colormytree.me/2026/01M8VTBKCTYQF8P8ABWB142QAQ">COLOR MY TREE 🎄</a><br>
-TYPOLOGY
-(╯°□°）╯︵ ┻━┻ *4w3 sx478; ELVF; enfp iee; choleric; sluai*
+<a href="https://colormytree.me/2026/01M8VTBKCTYQF8P8ABWB142QAQ">COLOR MY TREE 🎄</a>
+
+<br><br>
+
+TYPOLOGY (╯°□°）╯︵ ┻━┻<br>
+4w3 sx478; ELVF; enfp iee; choleric; sluai
+
 </div>
 
 <br>
