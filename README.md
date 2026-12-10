@@ -1,6 +1,7 @@
 <div align="center">
 
-<h1><b><i>Пррр я Мóло (o゜▽゜)o☆ — Mólo</i></b></h1>
+<h1><b><i>Пррр я Мóло (o゜▽゜)o☆ 
+Mólo</i></b></h1>
 
 <img src="./гифки/боб.gif" />
 <img src="https://komarev.com/ghpvc/?username=molohyi4ik&label=зырики&color=6aa230&style=for-the-badge" alt="зырики" />
@@ -10,16 +11,17 @@
 </div>
 <div align="center"><br>
 
-<img src="./гифки/cat-cats.gif" width="90" alt="gif" /><br>
+
+<img src="./гифки/dean-and-sam.gif" width="300" height="150" />
 <a href="https://molo.atabook.org/">atabook</a><br>
 <a href="https://t.me/mlh4kinfo">INFO</a><br>
 <a href="https://t.me/mlh4k">ART TGC</a><br>
 <a href="https://t.me/moloSPN">Molo's SPN channel</a><br>
+<a href="https://colormytree.me/2026/01M8VTBKCTYQF8P8ABWB142QAQ">COLOR MY TREE 🎄</a><br>
 
 </div>
 
-<br>
-
+<br><br>
 <img src="./гифки/transgender-trans.gif" width="50" height="30" />
 <img src="./гифки/human-pride.gif" width="90" height="50" />
 <img src="./гифки/gay-gay-pride.gif" width="50" height="30" />
@@ -30,15 +32,6 @@
 
 <br><br>
 
-***Click on the gif under for COLOR my tree link 🎄***
-
-↓ ↓ ↓
-
-<a href="https://colormytree.me/2026/01M8VTBKCTYQF8P8ABWB142QAQ">
-  <img src="./гифки/dean-winchester-christmas.gif" width="200" height="150" />
-</a>
-
-<br><br>
 
 ***TYPOLOGY***
 
