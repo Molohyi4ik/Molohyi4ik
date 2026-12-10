@@ -53,14 +53,14 @@
 
 <table>
   <tr>
-    <td>
-      atabook<br>
-      ввввв<br>
+    <td width="240">
+      <b>atabook</b><br>
+      <sub>ввввв</sub><br>
       вввв<br>
-      (wip)<br>
+      <i>(wip)</i><br>
       <a href="https://molo.atabook.org/">atabook</a>
     </td>
-    <td align="center" valign="middle">
+    <td width="120" align="center" valign="middle">
       <img src="./гифки/cat-cats.gif" width="90" alt="gif" />
     </td>
   </tr>
