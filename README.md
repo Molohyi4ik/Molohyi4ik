@@ -2,7 +2,7 @@
 
 <h1><b><i>Пррр я Мóло (o゜▽゜)o☆ — Mólo</i></b></h1>
 
-<img src="./гифкибоб.gif" />
+<img src="./гифки/боб.gif" />
 <img src="https://komarev.com/ghpvc/?username=molohyi4ik&label=зырики&color=6aa230&style=for-the-badge" alt="зырики" />
 
 <br><br>
