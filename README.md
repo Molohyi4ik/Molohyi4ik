@@ -22,7 +22,7 @@
 ↓ ↓ ↓
 
 <a href="https://colormytree.me/2026/01M8VTBKCTYQF8P8ABWB142QAQ">
-  <img src="C:\ГИТХАБИК\Molohyi4ik\гифки\dean-winchester-christmas.gif" width="200" height="150" />
+  <img src="./гифки/dean-winchester-christmas.gif" width="200" height="150" />
 </a>
 
 <br><br>
