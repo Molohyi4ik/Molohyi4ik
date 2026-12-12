@@ -25,4 +25,20 @@ TYPOLOGY (╯°□°）╯︵ ┻━┻<br>
 
 </div>
 
-<img src="./гифки/supernatural-dean-winchester.gif" width="90" /><img src="./гифки/mugshot-dean-winchester.gif" width="90" /><img src="./гифки/mugshot-sam-winchester.gif" width="90" /><img src="./гифки/hands-up-jensen-ackles.gif" width="90" /><img src="./гифки/aim-dean-winchester.gif" width="90" /><img src="./гифки/dean-winchester-wink.gif" width="90" /><img src="./гифки/j2-jared-padalecki.gif" width="90" /><img src="./гифки/look-over-john.gif" width="90" />
+<style>
+  table.gifs { border-collapse: collapse; border: none; }
+  table.gifs td { padding: 0; border: none; background: transparent; }
+</style>
+
+<table class="gifs">
+  <tr>
+    <td><img src="./гифки/supernatural-dean-winchester.gif" width="95" /></td>
+    <td><img src="./гифки/mugshot-dean-winchester.gif" width="95" /></td>
+    <td><img src="./гифки/mugshot-sam-winchester.gif" width="95" /></td>
+    <td><img src="./гифки/hands-up-jensen-ackles.gif" width="95" /></td>
+    <td><img src="./гифки/aim-dean-winchester.gif" width="95" /></td>
+    <td><img src="./гифки/dean-winchester-wink.gif" width="95" /></td>
+    <td><img src="./гифки/j2-jared-padalecki.gif" width="95" /></td>
+    <td><img src="./гифки/look-over-john.gif" width="95" /></td>
+  </tr>
+</table>
