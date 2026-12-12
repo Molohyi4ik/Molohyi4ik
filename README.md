@@ -25,4 +25,5 @@ TYPOLOGY (╯°□°）╯︵ ┻━┻<br>
 
 </div>
 
-<img src="./гифки/supernatural-dean-winchester.gif" width="85" /><img src="./гифки/mugshot-dean-winchester.gif" width="85" /><img src="./гифки/mugshot-sam-winchester.gif" width="85" /><img src="./гифки/hands-up-jensen-ackles.gif" width="85" /><img src="./гифки/aim-dean-winchester.gif" width="85" /><img src="./гифки/dean-winchester-wink.gif" width="85" /><img src="./гифки/j2-jared-padalecki.gif" width="85" /><img src="./гифки/look-over-john.gif" width="85" />
+<br>
+<img src="./гифки/supernatural-dean-winchester.gif" width="120" /><img src="./гифки/mugshot-dean-winchester.gif" width="120" /><img src="./гифки/mugshot-sam-winchester.gif" width="120" /><img src="./гифки/hands-up-jensen-ackles.gif" width="120" /><img src="./гифки/aim-dean-winchester.gif" width="120" /><img src="./гифки/dean-winchester-wink.gif" width="120" /><img src="./гифки/j2-jared-padalecki.gif" width="120" /><img src="./гифки/look-over-john.gif" width="120" />
