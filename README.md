@@ -1,7 +1,7 @@
 <div align="center">
 
 <h1><b><i>Пррр я Мóло (o゜▽゜)o☆ 
-<br><br>
+<br>
 Mólo</i></b></h1>
 
 <img src="./гифки/боб.gif" />
@@ -18,7 +18,6 @@ Mólo</i></b></h1>
 <a href="https://t.me/mlh4k">ART TGC</a><br>
 <a href="https://t.me/moloSPN">Molo's SPN channel</a><br>
 <a href="https://colormytree.me/2026/01M8VTBKCTYQF8P8ABWB142QAQ">COLOR MY TREE 🎄</a>
-
 <br>
 
 TYPOLOGY (╯°□°）╯︵ ┻━┻<br>
@@ -26,13 +25,15 @@ TYPOLOGY (╯°□°）╯︵ ┻━┻<br>
 
 </div>
 
-<br>
-<img src="./гифки/supernatural-dean-winchester.gif" width="120" />
-<img src="./гифки/mugshot-dean-winchester.gif" width="120" />
-<img src="./гифки/mugshot-sam-winchester.gif" width="120" />
-<img src="./гифки/hands-up-jensen-ackles.gif" width="120" />
-<img src="./гифки/aim-dean-winchester.gif" width="120" />
-<img src="./гифки/dean-winchester-wink.gif" width="120" />
-<img src="./гифки/j2-jared-padalecki.gif" width="120" />
-<img src="./гифки/look-over-john.gif" width="120" />
-</br>
+<table>
+  <tr>
+    <td><img src="./гифки/supernatural-dean-winchester.gif" width="95" /></td>
+    <td><img src="./гифки/mugshot-dean-winchester.gif" width="95" /></td>
+    <td><img src="./гифки/mugshot-sam-winchester.gif" width="95" /></td>
+    <td><img src="./гифки/hands-up-jensen-ackles.gif" width="95" /></td>
+    <td><img src="./гифки/aim-dean-winchester.gif" width="95" /></td>
+    <td><img src="./гифки/dean-winchester-wink.gif" width="95" /></td>
+    <td><img src="./гифки/j2-jared-padalecki.gif" width="95" /></td>
+    <td><img src="./гифки/look-over-john.gif" width="95" /></td>
+  </tr>
+</table>
