@@ -13,9 +13,9 @@ Mólo</i></b></h1>
 <div align="center"><br>
 
 <img src="./гифки/mybestieandme.gif" width="830" height="310" /><br>
-<a href="https://t.me/mlh4kinfo">INFO TGC</a>ᴵᴺ ᴿᵁ<br>
-<a href="https://t.me/mlh4k">ART TGC</a>ᴵᴺ ᴿᵁ<br>
-<a href="https://t.me/moloSPN">Molo's SPN channel</a>ᴵᴺ ᴿᵁ<br>
+<a href="https://t.me/mlh4kinfo">INFO TGC</a> ⁱⁿ ʳᵘˢ<br>
+<a href="https://t.me/mlh4k">ART TGC</a> ⁱⁿ ʳᵘˢ<br>
+<a href="https://t.me/moloSPN">Molo's SPN channel</a> ⁱⁿ ʳᵘˢ<br>
 <a href="https://molo.atabook.org/">atabook</a><br>
 <a href="https://colormytree.me/2026/01M8VTBKCTYQF8P8ABWB142QAQ">COLOR MY TREE 🎄</a>
 <br>
