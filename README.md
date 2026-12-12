@@ -25,7 +25,7 @@ TYPOLOGY (╯°□°）╯︵ ┻━┻<br>
 
 </div>
 
-<table>
+<table border="0" cellpadding="0" cellspacing="0">
   <tr>
     <td><img src="./гифки/supernatural-dean-winchester.gif" width="95" /></td>
     <td><img src="./гифки/mugshot-dean-winchester.gif" width="95" /></td>
