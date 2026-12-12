@@ -12,7 +12,7 @@ Mólo</i></b></h1>
 </div>
 <div align="center"><br>
 
-<img src="./гифки/mybestieandme.gif" width="650" height="310" /><br>
+<img src="./гифки/mybestieandme.gif" width="850" height="310" /><br>
 <a href="https://molo.atabook.org/">atabook</a><br>
 <a href="https://t.me/mlh4kinfo">INFO</a><br>
 <a href="https://t.me/mlh4k">ART TGC</a><br>
