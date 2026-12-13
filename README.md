@@ -26,7 +26,6 @@ TYPOLOGY (╯°□°）╯︵ ┻━┻<br>
 
 </div>
 
-<<<<<<< HEAD
 <table>
   <tr>
     <td><img src="./гифки/supernatural-dean-winchester.gif" width="95" /></td>
@@ -39,6 +38,5 @@ TYPOLOGY (╯°□°）╯︵ ┻━┻<br>
     <td><img src="./гифки/look-over-john.gif" width="95" /></td>
   </tr>
 </table>
-=======
+
 <br><img src="./гифки/supernatural-dean-winchester.gif" width="120" />&nbsp;&nbsp;<img src="./гифки/mugshot-dean-winchester.gif" width="120" />&nbsp;&nbsp;<img src="./гифки/mugshot-sam-winchester.gif" width="120" />&nbsp;&nbsp;<img src="./гифки/hands-up-jensen-ackles.gif" width="120" />&nbsp;&nbsp;<img src="./гифки/aim-dean-winchester.gif" width="120" />&nbsp;&nbsp;<img src="./гифки/dean-winchester-wink.gif" width="120" />&nbsp;&nbsp;<img src="./гифки/j2-jared-padalecki.gif" width="120" />&nbsp;&nbsp;<img src="./гифки/look-over-john.gif" width="120" />
->>>>>>> 7e198a74d956df117f1b539c20bbe90b5ccb0bd3
