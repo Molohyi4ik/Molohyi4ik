@@ -21,8 +21,8 @@ Mólo</i></b></h1>
 <br>
 
 TYPOLOGY (╯°□°）╯︵ ┻━┻<br>
-<br>
 4w3 sx478; ELVF; enfp iee; choleric-sanguine; sluai
+<br><br>
 <img src="./фото/4w3.jpeg" width="120" />&nbsp;&nbsp;<img src="./фото/три___.jpeg" width="120" />&nbsp;&nbsp;<img src="./фото/элвф.jpeg" width="120" />&nbsp;&nbsp;<img src="./фото/енфп.jpeg" width="120" />&nbsp;&nbsp;<img src="./фото/иее.jpeg" width="120" />&nbsp;&nbsp;<img src="./фото/холерик-сангвиник.jpeg" width="120" />&nbsp;&nbsp;<img src="./фото/слуаи.jpeg" width="120" />
 
 </div>
