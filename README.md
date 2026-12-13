@@ -21,7 +21,7 @@ Mólo</i></b></h1>
 <br>
 
 TYPOLOGY (╯°□°）╯︵ ┻━┻<br>
-4w3 sx478; ELVF; enfp iee; choleric; sluai
+4w3 sx478; ELVF; enfp iee; choleric-sanguine; sluai
 
 </div>
 
