@@ -12,7 +12,7 @@ Mólo</i></b></h1>
 </div>
 <div align="center"><br>
 
-<img src="./gifs_raw/other/mybestieandme.gif" width="830" height="310" /><br>
+<img src="./gifs_raw/spn/mybestieandme.gif" width="830" height="310" /><br>
       <a href="https://t.me/mlh4kinfo"> INFO TGC</a> ⁱⁿ ʳᵘˢ<br>
      <a href="https://t.me/mlh4k"> ART TGC</a> ⁱⁿ ʳᵘˢ<br>
      <a href="https://t.me/moloSPN"> Molo's SPN channel</a> ⁱⁿ ʳᵘˢ<br>
