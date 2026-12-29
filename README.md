@@ -4,7 +4,7 @@
 <br>
 Mólo</i></b></h1>
 
-<img src="./gifs_stamps/боб.gif" />
+<img src="./gifs_raw/боб.gif" />
 <img src="https://komarev.com/ghpvc/?username=molohyi4ik&label=зырики&color=6aa230&style=for-the-badge" alt="зырики" />
 
 <br>
@@ -12,7 +12,7 @@ Mólo</i></b></h1>
 </div>
 <div align="center"><br>
 
-<img src="./гифки/mybestieandme.gif" width="830" height="310" /><br>
+<img src="./gifs_raw/mybestieandme.gif" width="830" height="310" /><br>
       <a href="https://t.me/mlh4kinfo"> INFO TGC</a> ⁱⁿ ʳᵘˢ<br>
      <a href="https://t.me/mlh4k"> ART TGC</a> ⁱⁿ ʳᵘˢ<br>
      <a href="https://t.me/moloSPN"> Molo's SPN channel</a> ⁱⁿ ʳᵘˢ<br>
